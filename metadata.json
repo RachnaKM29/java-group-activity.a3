@@ -1,0 +1,6 @@
+{
+  "name": "Meridian AdMarket",
+  "description": "Digital advertising and publishing marketplace connecting advertisers, publishers, and platform administrators with booking workflows, ad uploads, analytics, and Spring Boot project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
